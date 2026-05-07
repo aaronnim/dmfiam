@@ -1,0 +1,254 @@
+.article {
+    max-width: 48rem;
+    margin: 0 auto;
+}
+
+.backLink {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.375rem;
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: var(--muted-foreground);
+    text-decoration: none;
+    margin-bottom: 2.5rem;
+    transition: color 0.2s ease, gap 0.2s ease;
+}
+
+.backLink:hover {
+    color: var(--accent);
+    gap: 0.625rem;
+}
+
+.eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-bottom: 1rem;
+}
+
+.eyebrowDivider {
+    width: 1.5rem;
+    height: 1px;
+    background: var(--accent);
+    opacity: 0.5;
+}
+
+.block {
+    margin-bottom: 3rem;
+}
+
+.blockHeading {
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+    color: var(--foreground);
+    display: flex;
+    align-items: center;
+    gap: 0.625rem;
+}
+
+.blockHeadingAccent {
+    width: 4px;
+    height: 1.25rem;
+    background: linear-gradient(180deg, var(--accent), #F97316);
+    border-radius: 2px;
+}
+
+.blockText {
+    font-size: 1rem;
+    line-height: 1.75;
+    color: var(--foreground);
+    margin-bottom: 1rem;
+}
+
+.subHeading {
+    font-size: 1.125rem;
+    font-weight: 600;
+    margin: 1.5rem 0 0.75rem;
+    color: var(--foreground);
+}
+
+.list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+.listItem {
+    display: flex;
+    gap: 0.75rem;
+    align-items: flex-start;
+    line-height: 1.6;
+    color: var(--foreground);
+}
+
+.listBullet {
+    width: 0.5rem;
+    height: 0.5rem;
+    border-radius: 9999px;
+    background-color: var(--accent);
+    margin-top: 0.5rem;
+    flex-shrink: 0;
+}
+
+.resultItem {
+    display: flex;
+    gap: 0.75rem;
+    align-items: flex-start;
+    line-height: 1.6;
+    color: var(--foreground);
+}
+
+.resultIcon {
+    color: var(--accent);
+    flex-shrink: 0;
+    margin-top: 0.125rem;
+}
+
+.outcomeCard {
+    background: var(--muted);
+    border: 1px solid var(--border);
+    border-left: 3px solid var(--accent);
+    border-radius: var(--radius);
+    padding: 1.5rem 1.75rem;
+    margin-top: 1.5rem;
+}
+
+.outcomeLabel {
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--muted-foreground);
+    margin-bottom: 0.75rem;
+}
+
+.takeawayCard {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 1rem;
+    padding: 2rem;
+    margin-top: 1rem;
+    position: relative;
+    overflow: hidden;
+}
+
+.takeawayCard::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 3px;
+    background: linear-gradient(90deg, var(--accent), #F97316);
+}
+
+.takeawayRow {
+    display: flex;
+    gap: 0.875rem;
+    align-items: flex-start;
+    padding: 0.75rem 0;
+}
+
+.takeawayRow + .takeawayRow {
+    border-top: 1px dashed var(--border);
+}
+
+.takeawayBadgeFrom,
+.takeawayBadgeTo {
+    font-size: 0.75rem;
+    font-weight: 700;
+    padding: 0.25rem 0.625rem;
+    border-radius: 9999px;
+    flex-shrink: 0;
+    margin-top: 0.0625rem;
+    letter-spacing: 0.04em;
+}
+
+.takeawayBadgeFrom {
+    background: rgba(148, 163, 184, 0.15);
+    color: var(--muted-foreground);
+}
+
+.takeawayBadgeTo {
+    background: linear-gradient(90deg, var(--accent), #F97316);
+    color: white;
+}
+
+.takeawayText {
+    line-height: 1.6;
+    color: var(--foreground);
+}
+
+.nextWrapper {
+    max-width: 48rem;
+    margin: 0 auto;
+    padding-top: 2.5rem;
+    border-top: 1px solid var(--border);
+}
+
+.nextLabel {
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--muted-foreground);
+    margin-bottom: 0.75rem;
+}
+
+.nextLink {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 1.25rem 1.5rem;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    text-decoration: none;
+    color: inherit;
+    transition: all 0.25s ease;
+}
+
+.nextLink:hover {
+    border-color: var(--accent);
+    transform: translateY(-2px);
+    box-shadow: 0 8px 16px -4px rgba(0, 0, 0, 0.08);
+}
+
+.nextLinkTitle {
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--foreground);
+}
+
+.nextLinkArrow {
+    color: var(--accent);
+    flex-shrink: 0;
+}
+
+.ctaWrapper {
+    text-align: center;
+    padding: 4rem 0;
+}
+
+.ctaTitle {
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+}
+
+.ctaSub {
+    font-size: 1.125rem;
+    color: var(--muted-foreground);
+    margin-bottom: 2rem;
+}

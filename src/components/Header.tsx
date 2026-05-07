@@ -15,6 +15,7 @@ const navLinks = [
     { name: "Home", href: "/" },
     { name: "Product", href: "/product" },
     { name: "Compliance", href: "/compliance" },
+    { name: "Case Studies", href: "/case-studies" },
     { name: "For Swiss SMEs", href: "/for-swiss-smes" },
     { name: "Contact", href: "/contact" },
 ];
